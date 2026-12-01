@@ -1185,7 +1185,8 @@ int start_func(int size, void *p)
 
 	DEBUG_PRINTF("pusbdata %p\n", &usbdata);
 
-	memset(g_async_chan, 0, sizeof(g_async_chan));
+	/* PSPURP: channels are cleared once in module_start; a driver restart (the PSPURP launcher swaps this
+	 * driver for USB storage during "Connect to PC" in developer mode) keeps PSPLink's shell/stdout channels. */
 
 	g_mainevent = sceKernelCreateEventFlag("USBEvent", 0x200, 0, NULL);
 	if(g_mainevent < 0)
