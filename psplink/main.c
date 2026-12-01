@@ -343,8 +343,12 @@ void initialise(SceSize args, void *argp)
 		g_sceUmdActivate(1, "disc0:");
 	}
 
-	/* Hook sceKernelExitGame */
-	apiHookByNid(refer_module_by_name("sceLoadExec", NULL), "LoadExecForUser", 0x05572A5F, exit_reset);
+	/* Hook sceKernelExitGame. PSPURP: not when the PSPURP launcher or its menu plugin loaded us alongside a
+	 * running program (argv[2] = "pspurp"): quitting that program must still go to the XMB. */
+	if(!(argc > 2 && strcmp(argv[2], "pspurp") == 0))
+	{
+		apiHookByNid(refer_module_by_name("sceLoadExec", NULL), "LoadExecForUser", 0x05572A5F, exit_reset);
+	}
 
 	unload_loader();
 
