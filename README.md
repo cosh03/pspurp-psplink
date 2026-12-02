@@ -1,3 +1,9 @@
+> **PSPURP fork of PSPLink (psplinkusb).** This `pspurp` branch adds two small changes so PSPLink USB
+> debugging works with [PSPURP](https://pspurp.quire-studio.com), the PSP Ultimate Revival Project (PSP
+> homebrew players and launcher for custom firmware PSPs). What changed and why: **[PSPURP.md](PSPURP.md)**.
+> Original project: [pspdev/psplinkusb](https://github.com/pspdev/psplinkusb). Everything below is
+> upstream's README.
+
 # Introduction
 
 PSPLINK allows you to start and debug homebrew for the Playstation Portable through USB. This can speed up development and make finding out what is causing a crash or bug easier. This page explains how to set it up and use it.
