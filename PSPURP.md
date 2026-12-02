@@ -80,4 +80,5 @@ Output is in `release/`. See upstream's [README.md](README.md) for details.
 
 ## License
 
-BSD, the same as upstream: see [LICENSE](LICENSE). The PSPURP changes are under the same licence.
+BSD, the same as upstream: see [LICENSE](LICENSE). The PSPURP changes are Copyright (c) 2026
+PSPURP contributors, under the same licence; upstream copyright notices are unchanged.
